@@ -6,5 +6,6 @@
 1. Install Django on the WSL terminal with: `pip install django`
 
 # Raspberry Pi
-1. user account: pi
-password: admin
+1. Booth the Raspberry Pi
+1. If asked, for account login: 
+* user account: pi password: admin
