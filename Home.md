@@ -3,8 +3,7 @@
 These instructions will help with the internal webpage and stuff. 
 
 ## Required Installation
-* [Python](https://www.python.org/downloads/) (2.7.15+ or higher)
-* Django
-* Window Subsystem for Linux terminal
-
+1. Window Subsystem for Linux terminal
+2. [Python](https://www.python.org/downloads/) (2.7.15+ or higher)
+3. Django
 
