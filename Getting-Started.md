@@ -8,5 +8,5 @@
 # Raspberry Pi
 1. Booth the Raspberry Pi
 2. If asked, for account login: 
-`user account: pi 
-password: admin`
+`user account: pi`
+`password: admin`
