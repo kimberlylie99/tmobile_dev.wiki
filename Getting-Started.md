@@ -1,4 +1,7 @@
 # Working on a Local Computer
+## How to Instal a Linux-Based Terminal
+
+
 ## How to Install Python
 1. Navigate to [Python.com](https://www.python.org/downloads/) and download a version 2.7.15+ or higher
 2. Install pip on the WSL terminal: `pip install pip`
