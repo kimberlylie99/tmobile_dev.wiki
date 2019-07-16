@@ -1,3 +1,10 @@
 # Welcome to the TVision's Internal Webpage Updates # 
 
-This is an internal webpage used for the TVision employees in Denver, CO. The webpage is used so that the employees can upload their respective data 
+These instructions will help with the internal webpage and stuff. 
+
+## Required Installation
+* [Python](https://www.python.org/downloads/) (2.7.15+ or higher)
+* Django
+* Window Subsystem for Linux terminal
+
+
