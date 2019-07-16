@@ -1,15 +1,32 @@
-# How to Install Python
+# Working on a Local Computer
+## How to Install Python
 1. Navigate to [Python.com](https://www.python.org/downloads/) and download a version 2.7.15+ or higher
 2. Install pip on the WSL terminal: `pip install pip`
 
-# How to Install Django
+## How to Install Django
 1. Install Django on the WSL terminal with: `pip install django`
 
-# Raspberry Pi
+# On a New Raspberry Pi
+## Getting Started
 1. Booth the Raspberry Pi
-2. If asked, for account login: 
-`username: pi`
-`password: admin`
-3. Navigate to the terminal
-4. Navigate to Documents: `cd Documents/`
-5. Clone the github repo: `git clone https://github.com/kimberlylie99/tmobile_dev.git`
+2. Navigate to the terminal
+3. Navigate to Documents: `cd Documents/`
+4. Clone the github repo: `git clone https://github.com/kimberlylie99/tmobile_dev.git`
+5. If asked for a github username and password, use your personal account
+6. Install Django
+7. Install matplotlib: `python -m pip install -U matplotlib`
+8. If matplotlib causes problems, run: `sudo apt-get install python-matplotlib`
+
+## Displaying the Webpage
+1. Log into testrail with personal username and password
+2. Run from terminal: `python manage.py runserver`
+3. Navigate to web browser to display webpage for user: `http://localhost:8000/tvision/`
+4. Navigate to web browser to display administration page: `http://localhost:8000/admin/`
+
+## Login Information
+### Raspberry Pi
+* Username: pi
+* Password: admin
+### Administration Login
+* Username: admin
+* Password: adminadmin
