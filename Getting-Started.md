@@ -10,3 +10,6 @@
 2. If asked, for account login: 
 `username: pi`
 `password: admin`
+3. Navigate to the terminal
+4. Navigate to Documents: `cd Documents/`
+5. Clone the github repo: `git clone https://github.com/kimberlylie99/tmobile_dev.git`
