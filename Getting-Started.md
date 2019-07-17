@@ -1,5 +1,5 @@
 # Working on a Local Computer
-## How to Instal a Linux-Based Terminal
+## How to Install a Linux-Based Terminal
 
 
 ## How to Install Python
@@ -11,7 +11,7 @@
 
 # On a New Raspberry Pi
 ## Getting Started
-1. Booth the Raspberry Pi
+1. Boot the Raspberry Pi
 2. Navigate to the terminal
 3. Navigate to Documents: `cd Documents/`
 4. Clone the github repo: `git clone https://github.com/kimberlylie99/tmobile_dev.git`
