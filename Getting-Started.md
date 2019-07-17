@@ -1,6 +1,14 @@
 # Working on a Local Computer
 ## How to Install a Linux-Based Terminal
+1. Open PowerShell as Administrator and run: `Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux`
+2. Restart your computer when prompted
+3. Download Ubuntu 18.04 from your Microsoft store or any Linux terminal 
 
+## Accessing Linux Environment from Command Line
+1. Open PowerShell as Administrator and run: `Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux`
+2. Restart your computer when prompted
+3. Open command prompt from your start menu
+4. Type: `bash` 
 
 ## How to Install Python
 1. Navigate to [Python.com](https://www.python.org/downloads/) and download a version 2.7.15+ or higher
