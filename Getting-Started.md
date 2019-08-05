@@ -33,11 +33,3 @@
 2. Run from terminal: `python manage.py runserver`
 3. Navigate to web browser to display webpage for user: `http://localhost:8000/tvision/`
 4. Navigate to web browser to display administration page: `http://localhost:8000/admin/`
-
-## Login Information
-### Raspberry Pi
-* Username: pi
-* Password: admin
-### Administration Login
-* Username: admin
-* Password: adminadmin
