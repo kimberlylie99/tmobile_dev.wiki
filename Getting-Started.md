@@ -25,8 +25,6 @@
 4. Clone the github repo: `git clone https://github.com/kimberlylie99/tmobile_dev.git`
 5. If asked for a github username and password, use your personal account
 6. Install Django
-7. Install matplotlib: `python -m pip install -U matplotlib`
-8. If matplotlib causes problems, run: `sudo apt-get install python-matplotlib`
 
 ## Displaying the Webpage
 1. Log into testrail with personal username and password
