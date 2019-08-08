@@ -26,6 +26,12 @@
 5. If asked for a github username and password, use your personal account
 6. Install Django
 
+## Editing the Webpage
+1. Navigate to web browser to access administration page: `http://localhost:8000/admin/`
+2. Navigate to respective links
+3. Use "page" (Automated page, Release page, Bug page) to add/edit the displayed data
+4. Use "links" (Automated links, Release links, Bug links) to add/edit the attached links
+
 ## Displaying the Webpage
 1. Log into testrail with personal username and password
 2. Run from terminal: `python manage.py runserver`
